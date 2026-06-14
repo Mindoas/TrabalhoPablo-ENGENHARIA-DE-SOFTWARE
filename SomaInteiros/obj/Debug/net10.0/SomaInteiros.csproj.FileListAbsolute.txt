@@ -1,0 +1,14 @@
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\bin\Debug\net10.0\SomaInteiros.exe
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\bin\Debug\net10.0\SomaInteiros.deps.json
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\bin\Debug\net10.0\SomaInteiros.runtimeconfig.json
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\bin\Debug\net10.0\SomaInteiros.dll
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\bin\Debug\net10.0\SomaInteiros.pdb
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.AssemblyInfoInputs.cache
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.AssemblyInfo.cs
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.csproj.CoreCompileInputs.cache
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.dll
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\refint\SomaInteiros.dll
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.pdb
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\SomaInteiros.genruntimeconfig.cache
+C:\Users\Mindoas\Desktop\Nova pasta\SomaInteiros\obj\Debug\net10.0\ref\SomaInteiros.dll
